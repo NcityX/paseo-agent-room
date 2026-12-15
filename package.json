@@ -1,0 +1,50 @@
+{
+  "name": "paseo-agent-room",
+  "version": "0.1.0",
+  "description": "Runs a shared multi-agent group conversation in a Paseo workspace, with mentions, automatic follow-ups and Stop.",
+  "private": true,
+  "license": "MIT",
+  "author": "NcityX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NcityX/paseo-agent-room.git"
+  },
+  "homepage": "https://github.com/NcityX/paseo-agent-room#readme",
+  "bugs": {
+    "url": "https://github.com/NcityX/paseo-agent-room/issues"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "multi-agent",
+    "agents",
+    "ai"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "README.md",
+    "DISTRIBUTION.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.16.0-beta.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.20.3",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}
